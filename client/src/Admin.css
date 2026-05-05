@@ -1,0 +1,79 @@
+/* Page background */
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+}
+
+/* Header */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1976d2;
+  color: white;
+  padding: 15px 25px;
+}
+
+.admin-header button {
+  margin-left: 10px;
+  background: white;
+  color: #1976d2;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+/* Container */
+.admin-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Cards */
+.admin-card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs */
+.admin-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Options grid */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* Button */
+.admin-card button {
+  margin-top: 10px;
+  width: 100%;
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-card button:hover {
+  background: #125aa0;
+}
+
+/* Question item */
+.question-item {
+  background: #f5f7fa;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
