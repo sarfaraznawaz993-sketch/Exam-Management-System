@@ -1,0 +1,222 @@
+/* 🌍 Page Container */
+.exam-page {
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+  padding-bottom: 30px;
+}
+
+/* 🔷 Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1976d2;
+  color: white;
+  padding: 15px 25px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ⏱ Timer */
+.timer {
+  background: #4caf50;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.timer.danger {
+  background: #ff5252;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* 🧱 Main Layout */
+.main-layout {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* 📋 Left Panel */
+.left-panel {
+  flex: 2;
+  max-width: 750px;
+}
+
+/* 📦 Right Panel */
+.right-panel {
+  flex: 1;
+  max-width: 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  height: fit-content;
+}
+
+/* 📄 Card */
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* 📝 Question text */
+.card p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* 🎯 Options */
+.option {
+  margin: 10px 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 16px;
+}
+
+.option:hover {
+  background: #e3f2fd;
+  transform: scale(1.02);
+}
+
+.option.selected {
+  background: #1976d2;
+  color: white;
+  border: none;
+}
+
+/* 🔘 Buttons */
+.exam-btn {
+  padding: 12px;
+  font-size: 15px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.exam-btn:hover {
+  background: #125aa0;
+  transform: translateY(-2px);
+}
+
+/* 🔁 Navigation */
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.nav-buttons .exam-btn {
+  flex: 1;
+}
+
+/* 📤 Submit */
+.submit-btn {
+  width: 100%;
+  margin-top: 10px;
+  background: #4caf50;
+}
+
+.submit-btn:hover {
+  background: #388e3c;
+}
+
+/* 📊 Sidebar grid */
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* 🔢 Question numbers */
+.q-number {
+  width: 40px;
+  height: 40px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.q-number:hover {
+  background: #ddd;
+}
+
+.q-number.active {
+  background: #1976d2;
+  color: white;
+}
+
+.q-number.answered {
+  background: #4caf50;
+  color: white;
+}
+
+/* 📊 Result Page */
+.result-page {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.result-card {
+  margin-bottom: 20px;
+}
+
+/* 📘 Review */
+.review-card {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.review-option {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+.review-option.correct {
+  background: #c8e6c9;
+}
+
+.review-option.wrong {
+  background: #ffcdd2;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .main-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .question-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
